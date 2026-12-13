@@ -1,0 +1,6 @@
+[
+  {"code":"BIENVENUE10","type":"percent","value":10,"minTotal":0,"active":true,"label":"10 % sur votre première commande"},
+  {"code":"ISCAE20","type":"percent","value":20,"minTotal":150,"active":true,"label":"20 % dès 150 DT d'achat"},
+  {"code":"MOINS15","type":"fixed","value":15,"minTotal":100,"active":true,"label":"15 DT offerts dès 100 DT"},
+  {"code":"LIVRAISON","type":"shipping","value":0,"minTotal":0,"active":true,"label":"Livraison offerte"}
+]

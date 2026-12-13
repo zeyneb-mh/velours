@@ -1,0 +1,2891 @@
+[
+ {
+  "id": "f-veste-fourrure",
+  "name": "Veste en fausse fourrure",
+  "category": "femme",
+  "type": "coat",
+  "price": 329.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f72.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Marron",
+    "hex": "#6B4A35",
+    "image": "/img/femme/f72.jpg",
+    "images": []
+   },
+   {
+    "name": "Taupe",
+    "hex": "#8E8174",
+    "image": "/img/femme/f67.jpg",
+    "images": []
+   },
+   {
+    "name": "Bordeaux",
+    "hex": "#5C1F24",
+    "image": "/img/femme/f73.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": true,
+  "stock": 8,
+  "description": "Veste courte en fausse fourrure, col tailleur, très douce."
+ },
+ {
+  "id": "f-ensemble-maille",
+  "name": "Ensemble en maille",
+  "category": "femme",
+  "type": "sweater",
+  "price": 249.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f71.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#3F2A20",
+    "image": "/img/femme/f71.jpg",
+    "images": [
+     "/img/femme/f61.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": true,
+  "stock": 22,
+  "description": "Ensemble pull col zippé et pantalon large en maille douce."
+ },
+ {
+  "id": "f-pull-camionneur",
+  "name": "Pull col camionneur",
+  "category": "femme",
+  "type": "sweater",
+  "price": 139.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f63.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#3F2A20",
+    "image": "/img/femme/f63.jpg",
+    "images": [
+     "/img/femme/f62.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": true,
+  "stock": 30,
+  "description": "Pull en maille torsadée, col zippé."
+ },
+ {
+  "id": "f-pull-raye",
+  "name": "Pull rayé",
+  "category": "femme",
+  "type": "sweater",
+  "price": 89.9,
+  "oldPrice": 129.0,
+  "recolor": false,
+  "image": "/img/femme/f75.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème et chocolat",
+    "hex": "#EDE3D0",
+    "image": "/img/femme/f75.jpg",
+    "images": []
+   },
+   {
+    "name": "Noir et crème",
+    "hex": "#2E2620",
+    "image": "/img/femme/f64.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": true,
+  "stock": 40,
+  "description": "Pull en maille rayé, coupe ample et épaules tombantes."
+ },
+ {
+  "id": "f-sabots",
+  "name": "Sabots en daim",
+  "category": "femme",
+  "type": "boots",
+  "price": 169.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f60.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Taupe",
+    "hex": "#B5A08A",
+    "image": "/img/femme/f60.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "isNew": true,
+  "stock": 18,
+  "description": "Sabots en daim, boucle sur le dessus, semelle liège."
+ },
+ {
+  "id": "f-ballerines-resille",
+  "name": "Ballerines en résille",
+  "category": "femme",
+  "type": "heels",
+  "price": 119.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f74.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/femme/f74.jpg",
+    "images": []
+   },
+   {
+    "name": "Crème",
+    "hex": "#EFE6D6",
+    "image": "/img/femme/f74.jpg",
+    "images": []
+   },
+   {
+    "name": "Bordeaux",
+    "hex": "#5C1F24",
+    "image": "/img/femme/f74.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "isNew": true,
+  "stock": 18,
+  "description": "Ballerines en résille à bride, bout rond."
+ },
+ {
+  "id": "f-echarpe-franges",
+  "name": "Écharpe à franges",
+  "category": "femme",
+  "type": "cap",
+  "price": 89.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f76.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#5A3A28",
+    "image": "/img/femme/f76.jpg",
+    "images": []
+   },
+   {
+    "name": "Blanc",
+    "hex": "#F4F1EA",
+    "image": "/img/femme/f65.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": true,
+  "stock": 45,
+  "description": "Grande écharpe douce à franges."
+ },
+ {
+  "id": "f-echarpe-monogramme",
+  "name": "Écharpe monogramme",
+  "category": "femme",
+  "type": "cap",
+  "price": 149.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f66.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Beige",
+    "hex": "#B9A58C",
+    "image": "/img/femme/f66.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": true,
+  "stock": 35,
+  "description": "Écharpe en laine à motif monogramme, bordure chocolat."
+ },
+ {
+  "id": "f-chapka",
+  "name": "Chapka en fausse fourrure",
+  "category": "femme",
+  "type": "cap",
+  "price": 58.9,
+  "oldPrice": 99.0,
+  "recolor": false,
+  "image": "/img/femme/f69.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Blanc",
+    "hex": "#F4F1EA",
+    "image": "/img/femme/f69.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": true,
+  "stock": 18,
+  "description": "Chapka chaude en fausse fourrure."
+ },
+ {
+  "id": "f-cache-oreilles",
+  "name": "Cache-oreilles en fausse fourrure",
+  "category": "femme",
+  "type": "cap",
+  "price": 49.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f70.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Taupe",
+    "hex": "#B5A08A",
+    "image": "/img/femme/f70.jpg",
+    "images": [
+     "/img/femme/f68.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": true,
+  "stock": 25,
+  "description": "Cache-oreilles pliables en fausse fourrure."
+ },
+ {
+  "id": "f-blouson-ceinture",
+  "name": "Blouson en cuir ceinturé",
+  "category": "femme",
+  "type": "jacket",
+  "price": 289.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f38.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/femme/f38.jpg",
+    "images": [
+     "/img/femme/f01.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Blouson court en cuir souple, col montant et ceinture à nouer."
+ },
+ {
+  "id": "f-veste-aviateur",
+  "name": "Veste aviateur en cuir et fourrure",
+  "category": "femme",
+  "type": "jacket",
+  "price": 291.9,
+  "oldPrice": 389.0,
+  "recolor": false,
+  "image": "/img/femme/f34.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/femme/f34.jpg",
+    "images": [
+     "/img/femme/f35.jpg",
+     "/img/femme/f36.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": false,
+  "stock": 3,
+  "description": "Veste aviateur en cuir, col et revers en fourrure douce."
+ },
+ {
+  "id": "f-blouson-oversize",
+  "name": "Blouson en cuir oversize",
+  "category": "femme",
+  "type": "jacket",
+  "price": 259.0,
+  "oldPrice": 299.0,
+  "recolor": false,
+  "image": "/img/femme/f37.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Bordeaux",
+    "hex": "#5C1F24",
+    "image": "/img/femme/f37.jpg",
+    "images": []
+   },
+   {
+    "name": "Noir",
+    "hex": "#1B1B1B",
+    "image": "/img/femme/f40.jpg",
+    "images": [
+     "/img/femme/f52.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Blouson oversize en cuir, col cheminée et poignets resserrés."
+ },
+ {
+  "id": "f-veste-laine",
+  "name": "Veste courte en laine",
+  "category": "femme",
+  "type": "jacket",
+  "price": 138.9,
+  "oldPrice": 199.0,
+  "recolor": false,
+  "image": "/img/femme/f02.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Bordeaux",
+    "hex": "#5C1F24",
+    "image": "/img/femme/f02.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Veste courte en laine, col montant et boutons pression."
+ },
+ {
+  "id": "f-caban",
+  "name": "Caban croisé ceinturé",
+  "category": "femme",
+  "type": "coat",
+  "price": 222.9,
+  "oldPrice": 319.0,
+  "recolor": false,
+  "image": "/img/femme/f50.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Rouge",
+    "hex": "#9E1B1F",
+    "image": "/img/femme/f50.jpg",
+    "images": [
+     "/img/femme/f04.jpg",
+     "/img/femme/f03.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Caban court croisé en laine, ceinture à la taille."
+ },
+ {
+  "id": "f-manteau-long",
+  "name": "Manteau long",
+  "category": "femme",
+  "type": "coat",
+  "price": 278.9,
+  "oldPrice": 349.0,
+  "recolor": false,
+  "image": "/img/femme/f54.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Écru",
+    "hex": "#EFE7DA",
+    "image": "/img/femme/f54.jpg",
+    "images": [
+     "/img/femme/f56.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Manteau long en laine, coupe droite et fluide."
+ },
+ {
+  "id": "f-gilet-tailleur",
+  "name": "Gilet de tailleur",
+  "category": "femme",
+  "type": "blazer",
+  "price": 129.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f46.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème",
+    "hex": "#EFE6D6",
+    "image": "/img/femme/f46.jpg",
+    "images": [
+     "/img/femme/f39.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": false,
+  "stock": 30,
+  "description": "Gilet de tailleur ajusté, boutons dorés."
+ },
+ {
+  "id": "f-ensemble-gilet",
+  "name": "Ensemble gilet et pantalon",
+  "category": "femme",
+  "type": "blazer",
+  "price": 193.9,
+  "oldPrice": 259.0,
+  "recolor": false,
+  "image": "/img/femme/f41.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Noir",
+    "hex": "#1B1B1B",
+    "image": "/img/femme/f41.jpg",
+    "images": []
+   },
+   {
+    "name": "Marine",
+    "hex": "#1F2A44",
+    "image": "/img/femme/f44.jpg",
+    "images": [
+     "/img/femme/f58.jpg"
+    ]
+   },
+   {
+    "name": "Taupe",
+    "hex": "#8C7B6B",
+    "image": "/img/femme/f51.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": false,
+  "stock": 30,
+  "description": "Ensemble gilet sans manches et pantalon large, coupe tailleur."
+ },
+ {
+  "id": "f-pull-creme",
+  "name": "Pull col rond",
+  "category": "femme",
+  "type": "sweater",
+  "price": 119.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f11.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème",
+    "hex": "#F1EBE0",
+    "image": "/img/femme/f11.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Pull doux en maille, coupe ample."
+ },
+ {
+  "id": "f-baskets-retro",
+  "name": "Baskets rétro en daim",
+  "category": "femme",
+  "type": "sneakers",
+  "price": 194.9,
+  "oldPrice": 229.0,
+  "recolor": false,
+  "image": "/img/femme/f06.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème",
+    "hex": "#EDE3D0",
+    "image": "/img/femme/f06.jpg",
+    "images": [
+     "/img/femme/f05.jpg"
+    ]
+   },
+   {
+    "name": "Marron",
+    "hex": "#5A3A28",
+    "image": "/img/femme/f57.jpg",
+    "images": []
+   },
+   {
+    "name": "Gris",
+    "hex": "#9A9A9A",
+    "image": "/img/femme/f48.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Baskets basses en cuir et daim, semelle gomme."
+ },
+ {
+  "id": "f-escarpins-slingback",
+  "name": "Escarpins slingback",
+  "category": "femme",
+  "type": "heels",
+  "price": 174.9,
+  "oldPrice": 219.0,
+  "recolor": false,
+  "image": "/img/femme/f07.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Noir",
+    "hex": "#1B1B1B",
+    "image": "/img/femme/f07.jpg",
+    "images": []
+   },
+   {
+    "name": "Nude",
+    "hex": "#D9B99B",
+    "image": "/img/femme/f08.jpg",
+    "images": [
+     "/img/femme/f45.jpg"
+    ]
+   },
+   {
+    "name": "Beige verni",
+    "hex": "#D7B48E",
+    "image": "/img/femme/f09.jpg",
+    "images": []
+   },
+   {
+    "name": "Bordeaux",
+    "hex": "#5C1F24",
+    "image": "/img/femme/f10.jpg",
+    "images": [
+     "/img/femme/f12.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Escarpins pointus à bride arrière."
+ },
+ {
+  "id": "f-bottes-hautes",
+  "name": "Bottes hautes en cuir",
+  "category": "femme",
+  "type": "boots",
+  "price": 389.0,
+  "oldPrice": 449.0,
+  "recolor": false,
+  "image": "/img/femme/f22.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#3F2A20",
+    "image": "/img/femme/f22.jpg",
+    "images": []
+   },
+   {
+    "name": "Bordeaux",
+    "hex": "#5C1F24",
+    "image": "/img/femme/f59.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "isNew": false,
+  "stock": 5,
+  "description": "Bottes hautes en cuir lisse, talon bloc."
+ },
+ {
+  "id": "f-ballerines",
+  "name": "Ballerines Mary Jane en daim",
+  "category": "femme",
+  "type": "heels",
+  "price": 159.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f53.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/femme/f53.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "isNew": false,
+  "stock": 30,
+  "description": "Ballerines en daim à bride, bout rond."
+ },
+ {
+  "id": "f-mules-fourrees",
+  "name": "Mules fourrées",
+  "category": "femme",
+  "type": "boots",
+  "price": 139.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f33.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Beige",
+    "hex": "#D8C8B4",
+    "image": "/img/femme/f33.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Mules à plateforme, doublure en fourrure douce."
+ },
+ {
+  "id": "f-sac-demi-lune",
+  "name": "Sac demi-lune verni",
+  "category": "femme",
+  "type": "bag",
+  "price": 189.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f13.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Blanc",
+    "hex": "#F4F1EA",
+    "image": "/img/femme/f13.jpg",
+    "images": []
+   },
+   {
+    "name": "Bordeaux",
+    "hex": "#6A1622",
+    "image": "/img/femme/f55.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 45,
+  "description": "Petit sac porté épaule en cuir verni."
+ },
+ {
+  "id": "f-sac-baguette",
+  "name": "Sac baguette",
+  "category": "femme",
+  "type": "bag",
+  "price": 186.9,
+  "oldPrice": 249.0,
+  "recolor": false,
+  "image": "/img/femme/f14.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Taupe",
+    "hex": "#B5A08A",
+    "image": "/img/femme/f14.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 2,
+  "description": "Sac baguette en cuir grainé, fermoir doré."
+ },
+ {
+  "id": "f-cabas-daim",
+  "name": "Cabas en daim",
+  "category": "femme",
+  "type": "bag",
+  "price": 279.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f43.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/femme/f43.jpg",
+    "images": [
+     "/img/femme/f42.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Grand cabas en daim, anses en cuir."
+ },
+ {
+  "id": "f-sac-seau",
+  "name": "Sac seau en daim",
+  "category": "femme",
+  "type": "bag",
+  "price": 229.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f17.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#3F2A20",
+    "image": "/img/femme/f17.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Sac seau en daim, poignée courte."
+ },
+ {
+  "id": "f-cabas-monogramme",
+  "name": "Cabas monogramme",
+  "category": "femme",
+  "type": "bag",
+  "price": 299.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f16.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Marron",
+    "hex": "#5A3A28",
+    "image": "/img/femme/f16.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 40,
+  "description": "Cabas en toile enduite et cuir, breloque cerises."
+ },
+ {
+  "id": "f-minaudiere",
+  "name": "Minaudière coquillage",
+  "category": "femme",
+  "type": "bag",
+  "price": 96.9,
+  "oldPrice": 149.0,
+  "recolor": false,
+  "image": "/img/femme/f28.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Ivoire",
+    "hex": "#F2EEE6",
+    "image": "/img/femme/f28.jpg",
+    "images": [
+     "/img/femme/f27.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 0,
+  "description": "Minaudière rigide en forme de coquillage."
+ },
+ {
+  "id": "f-sac-raphia",
+  "name": "Sac en raphia",
+  "category": "femme",
+  "type": "bag",
+  "price": 99.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f29.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Naturel",
+    "hex": "#C9A978",
+    "image": "/img/femme/f29.jpg",
+    "images": [
+     "/img/femme/f30.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Sac à main en raphia tressé."
+ },
+ {
+  "id": "f-sac-crochet",
+  "name": "Sac en crochet",
+  "category": "femme",
+  "type": "bag",
+  "price": 54.9,
+  "oldPrice": 79.0,
+  "recolor": false,
+  "image": "/img/femme/f32.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Bordeaux",
+    "hex": "#6A1622",
+    "image": "/img/femme/f32.jpg",
+    "images": []
+   },
+   {
+    "name": "Pastel",
+    "hex": "#CFE0C8",
+    "image": "/img/femme/f31.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Petit sac en crochet fait main."
+ },
+ {
+  "id": "f-montre-serpent",
+  "name": "Montre dorée serpent",
+  "category": "femme",
+  "type": "jewelry",
+  "price": 259.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f20.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Doré",
+    "hex": "#C9A54E",
+    "image": "/img/femme/f20.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 4,
+  "description": "Montre bracelet en métal doré, forme serpent."
+ },
+ {
+  "id": "f-coffret-montre",
+  "name": "Coffret montre et bracelets",
+  "category": "femme",
+  "type": "jewelry",
+  "price": 189.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f23.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Doré",
+    "hex": "#C9A54E",
+    "image": "/img/femme/f23.jpg",
+    "images": [
+     "/img/femme/f21.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Coffret cadeau : une montre et des bracelets assortis."
+ },
+ {
+  "id": "f-montre-cuir",
+  "name": "Montre bracelet cuir",
+  "category": "femme",
+  "type": "jewelry",
+  "price": 118.9,
+  "oldPrice": 149.0,
+  "recolor": false,
+  "image": "/img/femme/f19.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Noir et marron",
+    "hex": "#3F2A20",
+    "image": "/img/femme/f19.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 30,
+  "description": "Montre cadran rectangulaire, bracelet en cuir."
+ },
+ {
+  "id": "f-bagues",
+  "name": "Coffret de bagues dorées",
+  "category": "femme",
+  "type": "jewelry",
+  "price": 89.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f24.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Doré",
+    "hex": "#C9A54E",
+    "image": "/img/femme/f24.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Assortiment de bagues dorées à superposer."
+ },
+ {
+  "id": "f-bracelets",
+  "name": "Bracelets dorés",
+  "category": "femme",
+  "type": "jewelry",
+  "price": 79.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f25.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Doré",
+    "hex": "#C9A54E",
+    "image": "/img/femme/f25.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Bracelets joncs dorés, finitions variées."
+ },
+ {
+  "id": "f-boucles",
+  "name": "Boucles d'oreilles dorées",
+  "category": "femme",
+  "type": "jewelry",
+  "price": 59.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f47.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Doré",
+    "hex": "#C9A54E",
+    "image": "/img/femme/f47.jpg",
+    "images": [
+     "/img/femme/f49.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Lot de boucles d'oreilles dorées, formes sculptées."
+ },
+ {
+  "id": "f-lunettes",
+  "name": "Lunettes ovales",
+  "category": "femme",
+  "type": "cap",
+  "price": 79.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f18.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Écaille",
+    "hex": "#6B4A2E",
+    "image": "/img/femme/f18.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Lunettes de soleil ovales, monture fine."
+ },
+ {
+  "id": "f-ceinture",
+  "name": "Ceinture en cuir",
+  "category": "femme",
+  "type": "cap",
+  "price": 69.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f15.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Noir, marron, crème",
+    "hex": "#5A3A28",
+    "image": "/img/femme/f15.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "isNew": false,
+  "stock": 45,
+  "description": "Ceinture en cuir, boucle dorée."
+ },
+ {
+  "id": "f-pinces",
+  "name": "Pinces à cheveux",
+  "category": "femme",
+  "type": "cap",
+  "price": 39.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/femme/f26.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème et doré",
+    "hex": "#E8DCC6",
+    "image": "/img/femme/f26.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Assortiment de pinces à cheveux."
+ },
+ {
+  "id": "h-chemise-lin",
+  "name": "Chemise en lin",
+  "category": "homme",
+  "type": "shirt",
+  "price": 96.9,
+  "oldPrice": 139.0,
+  "recolor": false,
+  "image": "/img/homme/h34.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/homme/h34.jpg",
+    "images": []
+   },
+   {
+    "name": "Écru",
+    "hex": "#EFE6D6",
+    "image": "/img/homme/h35.jpg",
+    "images": []
+   },
+   {
+    "name": "Taupe",
+    "hex": "#8C7B6B",
+    "image": "/img/homme/h36.jpg",
+    "images": [
+     "/img/homme/h37.jpg"
+    ]
+   },
+   {
+    "name": "Marine",
+    "hex": "#1F2A44",
+    "image": "/img/homme/h33.jpg",
+    "images": []
+   },
+   {
+    "name": "Bordeaux",
+    "hex": "#5C1F24",
+    "image": "/img/homme/h38.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": true,
+  "stock": 25,
+  "description": "Chemise ample en lin, manches longues."
+ },
+ {
+  "id": "h-pantalon-plisse",
+  "name": "Pantalon large plissé",
+  "category": "homme",
+  "type": "jeans",
+  "price": 169.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h43.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Beige",
+    "hex": "#CDB89C",
+    "image": "/img/homme/h43.jpg",
+    "images": []
+   },
+   {
+    "name": "Taupe",
+    "hex": "#8C7B6B",
+    "image": "/img/homme/h45.jpg",
+    "images": []
+   },
+   {
+    "name": "Marine",
+    "hex": "#1F2A44",
+    "image": "/img/homme/h44.jpg",
+    "images": []
+   },
+   {
+    "name": "Noir",
+    "hex": "#1B1B1B",
+    "image": "/img/homme/h41.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "38",
+   "40",
+   "42",
+   "44",
+   "46"
+  ],
+  "isNew": true,
+  "stock": 30,
+  "description": "Pantalon large à plis, taille haute, tombé fluide."
+ },
+ {
+  "id": "h-jean-droit",
+  "name": "Jean droit délavé",
+  "category": "homme",
+  "type": "jeans",
+  "price": 139.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h40.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Bleu clair",
+    "hex": "#9DB6D3",
+    "image": "/img/homme/h40.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "38",
+   "40",
+   "42",
+   "44",
+   "46"
+  ],
+  "isNew": true,
+  "stock": 22,
+  "description": "Jean coupe droite en denim délavé."
+ },
+ {
+  "id": "h-baskets-toile",
+  "name": "Baskets en toile",
+  "category": "homme",
+  "type": "sneakers",
+  "price": 149.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h31.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Beige",
+    "hex": "#D8CBB8",
+    "image": "/img/homme/h31.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "isNew": true,
+  "stock": 35,
+  "description": "Baskets en toile, détails en cuir chocolat."
+ },
+ {
+  "id": "h-baskets-bicolores",
+  "name": "Baskets bicolores",
+  "category": "homme",
+  "type": "sneakers",
+  "price": 189.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h32.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Gris et marine",
+    "hex": "#9A9A9A",
+    "image": "/img/homme/h32.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "isNew": true,
+  "stock": 18,
+  "description": "Baskets en cuir et daim, bande marine."
+ },
+ {
+  "id": "h-chemise",
+  "name": "Chemise en coton",
+  "category": "homme",
+  "type": "shirt",
+  "price": 129.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h15.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Blanc",
+    "hex": "#FFFFFF",
+    "image": "/img/homme/h15.jpg",
+    "images": [
+     "/img/homme/h10.jpg",
+     "/img/homme/h14.jpg"
+    ]
+   },
+   {
+    "name": "Bleu ciel",
+    "hex": "#A9C3E0",
+    "image": "/img/homme/h13.jpg",
+    "images": []
+   },
+   {
+    "name": "Marine",
+    "hex": "#1F2A44",
+    "image": "/img/homme/h11.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Chemise en popeline de coton, col classique."
+ },
+ {
+  "id": "h-pantalon-pinces",
+  "name": "Pantalon à pinces",
+  "category": "homme",
+  "type": "jeans",
+  "price": 159.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h10.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Beige",
+    "hex": "#C8B59A",
+    "image": "/img/homme/h10.jpg",
+    "images": [
+     "/img/homme/h16.jpg"
+    ]
+   },
+   {
+    "name": "Crème",
+    "hex": "#EFE6D6",
+    "image": "/img/homme/h11.jpg",
+    "images": []
+   },
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/homme/h12.jpg",
+    "images": []
+   },
+   {
+    "name": "Noir",
+    "hex": "#1B1B1B",
+    "image": "/img/homme/h28.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": false,
+  "stock": 25,
+  "description": "Pantalon à pinces, taille haute et jambe droite."
+ },
+ {
+  "id": "h-polo-maille",
+  "name": "Polo en maille",
+  "category": "homme",
+  "type": "shirt",
+  "price": 119.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h09.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème",
+    "hex": "#EFE6D6",
+    "image": "/img/homme/h09.jpg",
+    "images": [
+     "/img/homme/h12.jpg"
+    ]
+   },
+   {
+    "name": "Olive",
+    "hex": "#5F6650",
+    "image": "/img/homme/h39.jpg",
+    "images": [
+     "/img/homme/h42.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Polo en maille fine, col contrasté."
+ },
+ {
+  "id": "h-polo-raye",
+  "name": "Polo en maille rayé",
+  "category": "homme",
+  "type": "sweater",
+  "price": 139.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h05.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème et marine",
+    "hex": "#EFE6D6",
+    "image": "/img/homme/h05.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": false,
+  "stock": 45,
+  "description": "Polo manches longues en maille rayée."
+ },
+ {
+  "id": "h-pull-zip",
+  "name": "Pull col zippé en maille",
+  "category": "homme",
+  "type": "sweater",
+  "price": 134.9,
+  "oldPrice": 169.0,
+  "recolor": false,
+  "image": "/img/homme/h19.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Camel",
+    "hex": "#A88A6A",
+    "image": "/img/homme/h19.jpg",
+    "images": [
+     "/img/homme/h16.jpg"
+    ]
+   },
+   {
+    "name": "Crème",
+    "hex": "#EFE6D6",
+    "image": "/img/homme/h04.jpg",
+    "images": []
+   },
+   {
+    "name": "Gris",
+    "hex": "#9A9A9A",
+    "image": "/img/homme/h18.jpg",
+    "images": []
+   },
+   {
+    "name": "Bordeaux",
+    "hex": "#4E1F24",
+    "image": "/img/homme/h17.jpg",
+    "images": []
+   },
+   {
+    "name": "Marine",
+    "hex": "#1F2A44",
+    "image": "/img/homme/h28.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": false,
+  "stock": 40,
+  "description": "Pull en maille torsadée, col camionneur zippé."
+ },
+ {
+  "id": "h-pull-cotele",
+  "name": "Pull en maille côtelée",
+  "category": "homme",
+  "type": "sweater",
+  "price": 149.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h08.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Camel",
+    "hex": "#A88A6A",
+    "image": "/img/homme/h08.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Pull en maille côtelée, à porter sur une chemise."
+ },
+ {
+  "id": "h-sweat-zip",
+  "name": "Sweat col zippé",
+  "category": "homme",
+  "type": "sweater",
+  "price": 75.9,
+  "oldPrice": 109.0,
+  "recolor": false,
+  "image": "/img/homme/h01.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#3F2A20",
+    "image": "/img/homme/h01.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Sweat épais à col montant zippé."
+ },
+ {
+  "id": "h-bomber",
+  "name": "Blouson bomber",
+  "category": "homme",
+  "type": "jacket",
+  "price": 163.9,
+  "oldPrice": 219.0,
+  "recolor": false,
+  "image": "/img/homme/h02.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Kaki",
+    "hex": "#5F6650",
+    "image": "/img/homme/h02.jpg",
+    "images": []
+   },
+   {
+    "name": "Beige",
+    "hex": "#CFC4B2",
+    "image": "/img/homme/h03.jpg",
+    "images": []
+   },
+   {
+    "name": "Noir",
+    "hex": "#1B1B1B",
+    "image": "/img/homme/h06.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Blouson bomber léger, col et poignets côtelés."
+ },
+ {
+  "id": "h-blouson-daim",
+  "name": "Blouson Harrington",
+  "category": "homme",
+  "type": "jacket",
+  "price": 289.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h07.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/homme/h07.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "isNew": false,
+  "stock": 3,
+  "description": "Blouson court en daim, col classique et fermeture zippée."
+ },
+ {
+  "id": "h-mocassins",
+  "name": "Mocassins",
+  "category": "homme",
+  "type": "shoes",
+  "price": 194.9,
+  "oldPrice": 229.0,
+  "recolor": false,
+  "image": "/img/homme/h20.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Daim chocolat",
+    "hex": "#3F2A20",
+    "image": "/img/homme/h20.jpg",
+    "images": []
+   },
+   {
+    "name": "Cuir noir à glands",
+    "hex": "#1B1B1B",
+    "image": "/img/homme/h21.jpg",
+    "images": []
+   },
+   {
+    "name": "Cuir noir penny",
+    "hex": "#111111",
+    "image": "/img/homme/h22.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "isNew": false,
+  "stock": 6,
+  "description": "Mocassins en cuir ou en daim, semelle fine."
+ },
+ {
+  "id": "h-baskets-cuir",
+  "name": "Baskets en cuir",
+  "category": "homme",
+  "type": "sneakers",
+  "price": 199.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/homme/h24.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Blanc",
+    "hex": "#F4F4F2",
+    "image": "/img/homme/h24.jpg",
+    "images": [
+     "/img/homme/h23.jpg",
+     "/img/homme/h29.jpg"
+    ]
+   },
+   {
+    "name": "Taupe",
+    "hex": "#7A6A58",
+    "image": "/img/homme/h25.jpg",
+    "images": []
+   },
+   {
+    "name": "Crème",
+    "hex": "#EFE6D6",
+    "image": "/img/homme/h30.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Baskets basses en cuir lisse."
+ },
+ {
+  "id": "h-baskets-daim",
+  "name": "Baskets rétro en daim",
+  "category": "homme",
+  "type": "sneakers",
+  "price": 163.9,
+  "oldPrice": 219.0,
+  "recolor": false,
+  "image": "/img/homme/h26.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Gris",
+    "hex": "#9A9A9A",
+    "image": "/img/homme/h26.jpg",
+    "images": []
+   },
+   {
+    "name": "Taupe",
+    "hex": "#9C8878",
+    "image": "/img/homme/h27.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "isNew": false,
+  "stock": 25,
+  "description": "Baskets rétro en daim et cuir, semelle gomme."
+ },
+ {
+  "id": "e-parka-sherpa",
+  "name": "Parka doublée sherpa",
+  "category": "enfant",
+  "type": "jacket",
+  "price": 139.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e25.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Bordeaux",
+    "hex": "#6A1622",
+    "image": "/img/enfant/e25.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": true,
+  "stock": 18,
+  "description": "Parka en velours côtelé doublée de sherpa."
+ },
+ {
+  "id": "e-manteau-sherpa",
+  "name": "Manteau sherpa",
+  "category": "enfant",
+  "type": "coat",
+  "price": 129.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e26.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème",
+    "hex": "#F1EBE0",
+    "image": "/img/enfant/e26.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": true,
+  "stock": 35,
+  "description": "Manteau doux en sherpa, liseré chocolat et nœud."
+ },
+ {
+  "id": "e-blouson-jean",
+  "name": "Blouson et jean large",
+  "category": "enfant",
+  "type": "set",
+  "price": 139.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e35.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Marine",
+    "hex": "#1F2A44",
+    "image": "/img/enfant/e35.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": true,
+  "stock": 40,
+  "description": "Blouson court marine et jean large délavé."
+ },
+ {
+  "id": "e-ensemble-zip",
+  "name": "Pull zippé et pantalon",
+  "category": "enfant",
+  "type": "set",
+  "price": 109.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e36.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Olive",
+    "hex": "#5F6650",
+    "image": "/img/enfant/e36.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "6 mois",
+   "12 mois",
+   "18 mois",
+   "2 ans",
+   "4 ans"
+  ],
+  "isNew": true,
+  "stock": 18,
+  "description": "Pull col zippé en maille et pantalon en toile."
+ },
+ {
+  "id": "e-ensemble-surchemise",
+  "name": "Surchemise et pantalon en velours",
+  "category": "enfant",
+  "type": "set",
+  "price": 119.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e38.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème et chocolat",
+    "hex": "#EFE6D6",
+    "image": "/img/enfant/e38.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "6 mois",
+   "12 mois",
+   "18 mois",
+   "2 ans"
+  ],
+  "isNew": true,
+  "stock": 35,
+  "description": "Surchemise texturée et pantalon en velours côtelé."
+ },
+ {
+  "id": "e-pull-sans-manches",
+  "name": "Pull sans manches et chemise",
+  "category": "enfant",
+  "type": "set",
+  "price": 99.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e39.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème",
+    "hex": "#F1EBE0",
+    "image": "/img/enfant/e39.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": true,
+  "stock": 18,
+  "description": "Pull sans manches col V et chemise chocolat."
+ },
+ {
+  "id": "e-jean-large",
+  "name": "Jean large",
+  "category": "enfant",
+  "type": "jeans",
+  "price": 69.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e33.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Bleu",
+    "hex": "#5B7DB1",
+    "image": "/img/enfant/e33.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": true,
+  "stock": 35,
+  "description": "Jean large en denim délavé."
+ },
+ {
+  "id": "e-sweat-brode",
+  "name": "Sweat brodé",
+  "category": "enfant",
+  "type": "sweater",
+  "price": 59.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e34.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Marine",
+    "hex": "#1F2A44",
+    "image": "/img/enfant/e34.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": true,
+  "stock": 22,
+  "description": "Sweat en molleton brodé."
+ },
+ {
+  "id": "e-mocassins",
+  "name": "Mocassins",
+  "category": "enfant",
+  "type": "shoes",
+  "price": 89.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e27.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/enfant/e27.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "22",
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "isNew": true,
+  "stock": 30,
+  "description": "Mocassins en suédine, semelle antidérapante."
+ },
+ {
+  "id": "e-baskets-scratch",
+  "name": "Baskets à scratch",
+  "category": "enfant",
+  "type": "sneakers",
+  "price": 79.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e28.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Beige et blanc",
+    "hex": "#D8C3A5",
+    "image": "/img/enfant/e28.jpg",
+    "images": []
+   },
+   {
+    "name": "Blanc",
+    "hex": "#F4F4F2",
+    "image": "/img/enfant/e29.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "22",
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "isNew": true,
+  "stock": 40,
+  "description": "Baskets en cuir à scratch."
+ },
+ {
+  "id": "e-ballerines-perles",
+  "name": "Ballerines à perles",
+  "category": "enfant",
+  "type": "heels",
+  "price": 79.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e30.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Blanc",
+    "hex": "#F4F1EA",
+    "image": "/img/enfant/e30.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "22",
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "isNew": true,
+  "stock": 0,
+  "description": "Ballerines à nœud et bride de perles."
+ },
+ {
+  "id": "e-sandales-noeud",
+  "name": "Sandales à nœud",
+  "category": "enfant",
+  "type": "heels",
+  "price": 69.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e31.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Beige",
+    "hex": "#D8C3A5",
+    "image": "/img/enfant/e31.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "22",
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "isNew": true,
+  "stock": 30,
+  "description": "Sandales à nœud et perles, scratch."
+ },
+ {
+  "id": "e-espadrilles",
+  "name": "Espadrilles brodées",
+  "category": "enfant",
+  "type": "heels",
+  "price": 59.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e32.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Naturel",
+    "hex": "#D8C8B4",
+    "image": "/img/enfant/e32.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "22",
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "isNew": true,
+  "stock": 45,
+  "description": "Espadrilles brodées de cerises."
+ },
+ {
+  "id": "e-manteau-fourrure",
+  "name": "Manteau en fausse fourrure",
+  "category": "enfant",
+  "type": "coat",
+  "price": 134.9,
+  "oldPrice": 169.0,
+  "recolor": false,
+  "image": "/img/enfant/e21.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Blanc",
+    "hex": "#F4F1EA",
+    "image": "/img/enfant/e21.jpg",
+    "images": [
+     "/img/enfant/e22.jpg"
+    ]
+   },
+   {
+    "name": "Rose",
+    "hex": "#EBC9C9",
+    "image": "/img/enfant/e23.jpg",
+    "images": []
+   },
+   {
+    "name": "Beige",
+    "hex": "#D8C8B4",
+    "image": "/img/enfant/e24.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 2,
+  "description": "Manteau doux en fausse fourrure, capuche et nœud."
+ },
+ {
+  "id": "e-veste-reversible",
+  "name": "Veste en fausse fourrure bicolore",
+  "category": "enfant",
+  "type": "jacket",
+  "price": 139.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e11.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Noir et crème",
+    "hex": "#2E2620",
+    "image": "/img/enfant/e11.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "6 mois",
+   "12 mois",
+   "18 mois",
+   "2 ans"
+  ],
+  "isNew": false,
+  "stock": 30,
+  "description": "Veste courte matelassée, col et poignets en fausse fourrure."
+ },
+ {
+  "id": "e-blouson-peau",
+  "name": "Blouson col fourrure",
+  "category": "enfant",
+  "type": "jacket",
+  "price": 149.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e02.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#4E3524",
+    "image": "/img/enfant/e02.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Blouson en suédine, col et doublure en fausse fourrure."
+ },
+ {
+  "id": "e-robe-velours",
+  "name": "Robe en velours",
+  "category": "enfant",
+  "type": "dress",
+  "price": 73.9,
+  "oldPrice": 99.0,
+  "recolor": false,
+  "image": "/img/enfant/e14.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Bordeaux",
+    "hex": "#6A1622",
+    "image": "/img/enfant/e14.jpg",
+    "images": []
+   },
+   {
+    "name": "Marine",
+    "hex": "#1F2A44",
+    "image": "/img/enfant/e15.jpg",
+    "images": []
+   },
+   {
+    "name": "Chocolat",
+    "hex": "#7A5233",
+    "image": "/img/enfant/e16.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 30,
+  "description": "Robe en velours à manches longues, volants ou col claudine."
+ },
+ {
+  "id": "e-pull-gaufre",
+  "name": "Pull en maille gaufrée",
+  "category": "enfant",
+  "type": "sweater",
+  "price": 47.9,
+  "oldPrice": 69.0,
+  "recolor": false,
+  "image": "/img/enfant/e05.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Taupe",
+    "hex": "#A08C7A",
+    "image": "/img/enfant/e05.jpg",
+    "images": []
+   },
+   {
+    "name": "Crème",
+    "hex": "#F1EBE0",
+    "image": "/img/enfant/e07.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 25,
+  "description": "Pull doux en maille gaufrée."
+ },
+ {
+  "id": "e-pull-noeuds",
+  "name": "Pull à nœuds et jupe plissée",
+  "category": "enfant",
+  "type": "set",
+  "price": 119.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e18.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Rose poudré",
+    "hex": "#EBC9C9",
+    "image": "/img/enfant/e18.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 25,
+  "description": "Ensemble pull brodé de nœuds et jupe plissée."
+ },
+ {
+  "id": "e-ensemble-velours",
+  "name": "Pull ajouré et jupe en velours",
+  "category": "enfant",
+  "type": "set",
+  "price": 129.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e19.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Chocolat",
+    "hex": "#5A3A28",
+    "image": "/img/enfant/e19.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Ensemble pull ajouré crème et jupe en velours côtelé."
+ },
+ {
+  "id": "e-ensemble-volants",
+  "name": "Cardigan fleuri et jupe à volants",
+  "category": "enfant",
+  "type": "set",
+  "price": 129.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e20.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Beige",
+    "hex": "#D8C3A5",
+    "image": "/img/enfant/e20.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 45,
+  "description": "Cardigan à fleurs en relief et jupe à volants."
+ },
+ {
+  "id": "e-ensemble-coeurs",
+  "name": "Cardigan et jean à cœurs",
+  "category": "enfant",
+  "type": "set",
+  "price": 88.9,
+  "oldPrice": 119.0,
+  "recolor": false,
+  "image": "/img/enfant/e17.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème",
+    "hex": "#F1EBE0",
+    "image": "/img/enfant/e17.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Cardigan en maille et jean brodé de cœurs."
+ },
+ {
+  "id": "e-ensemble-sweat",
+  "name": "Ensemble sweat et jogger",
+  "category": "enfant",
+  "type": "set",
+  "price": 99.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e01.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Bordeaux et crème",
+    "hex": "#6A1622",
+    "image": "/img/enfant/e01.jpg",
+    "images": [
+     "/img/enfant/e37.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "6 mois",
+   "12 mois",
+   "18 mois",
+   "2 ans",
+   "4 ans"
+  ],
+  "isNew": false,
+  "stock": 40,
+  "description": "Sweat en molleton et jogger en velours."
+ },
+ {
+  "id": "e-ensemble-polo",
+  "name": "Ensemble polo et short",
+  "category": "enfant",
+  "type": "set",
+  "price": 89.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e03.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Bleu ciel",
+    "hex": "#A9C3E0",
+    "image": "/img/enfant/e03.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 45,
+  "description": "Polo en maille, short et foulard."
+ },
+ {
+  "id": "e-ensemble-gilet",
+  "name": "Ensemble gilet ourson",
+  "category": "enfant",
+  "type": "set",
+  "price": 99.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e12.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Crème",
+    "hex": "#EFE6D6",
+    "image": "/img/enfant/e12.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 22,
+  "description": "Gilet en maille ourson, chemise et short."
+ },
+ {
+  "id": "e-ensemble-chemise",
+  "name": "Ensemble chemise et short",
+  "category": "enfant",
+  "type": "set",
+  "price": 89.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e13.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Blanc",
+    "hex": "#FFFFFF",
+    "image": "/img/enfant/e13.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "2 ans",
+   "4 ans",
+   "6 ans",
+   "8 ans"
+  ],
+  "isNew": false,
+  "stock": 18,
+  "description": "Chemise et short en coton texturé, col en broderie."
+ },
+ {
+  "id": "e-bonnet",
+  "name": "Bonnet en maille",
+  "category": "enfant",
+  "type": "cap",
+  "price": 29.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e06.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Taupe et crème",
+    "hex": "#B5A08A",
+    "image": "/img/enfant/e06.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "Unique"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Bonnet en maille côtelée."
+ },
+ {
+  "id": "e-baskets",
+  "name": "Baskets rétro",
+  "category": "enfant",
+  "type": "sneakers",
+  "price": 70.9,
+  "oldPrice": 89.0,
+  "recolor": false,
+  "image": "/img/enfant/e08.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Taupe",
+    "hex": "#9C8878",
+    "image": "/img/enfant/e08.jpg",
+    "images": [
+     "/img/enfant/e09.jpg"
+    ]
+   }
+  ],
+  "sizes": [
+   "22",
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "isNew": false,
+  "stock": 25,
+  "description": "Baskets rétro en daim, scratch facile."
+ },
+ {
+  "id": "e-bottines",
+  "name": "Bottines chelsea",
+  "category": "enfant",
+  "type": "boots",
+  "price": 99.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e10.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Noir",
+    "hex": "#1B1B1B",
+    "image": "/img/enfant/e10.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "22",
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "isNew": false,
+  "stock": 35,
+  "description": "Bottines chelsea en cuir lisse."
+ },
+ {
+  "id": "e-sabots",
+  "name": "Sabots en daim",
+  "category": "enfant",
+  "type": "boots",
+  "price": 79.0,
+  "oldPrice": null,
+  "recolor": false,
+  "image": "/img/enfant/e04.jpg",
+  "images": [],
+  "worn": [],
+  "colors": [
+   {
+    "name": "Taupe",
+    "hex": "#B5A08A",
+    "image": "/img/enfant/e04.jpg",
+    "images": []
+   }
+  ],
+  "sizes": [
+   "22",
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "isNew": false,
+  "stock": 30,
+  "description": "Sabots en daim, boucle, semelle souple."
+ }
+]

@@ -1,0 +1,8 @@
+node_modules/
+.env
+.mongo-data/
+api.log
+_to_delete/
+dist/
+dist-artifact/
+.DS_Store
